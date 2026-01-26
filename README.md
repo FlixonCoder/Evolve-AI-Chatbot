@@ -3,7 +3,6 @@
 **Evolve AI Chatbot** is a modern, responsive chat application powered by Google's Gemini 2.5 Flash model. It features a sleek, dark-themed UI with glassmorphism effects, typing animations, and session-aware conversations that persist across page reloads.
 
 ![Evolve AI Chatbot Interface](screenshot/image.png)
-*(Note: Please add a screenshot of the application here)*
 
 ## Features
 
